@@ -1,0 +1,58 @@
+================================================================================
+CUSTOMER SEGMENT PERSONAS
+================================================================================
+
+
+╔════════════════════════════════════════════════════════════╗
+║  SEGMENT 0: Early Career · Budget-Conscious · Young Families
+║  1352 customers (60.4% of total)
+╚════════════════════════════════════════════════════════════╝
+
+📊 DEMOGRAPHIC PROFILE:
+• Income: Low Income ($38,882)
+• Life Stage: Early Career
+• Family: One Child
+• Household Size: ~3 people
+
+💰 SPENDING BEHAVIOR:
+• Spending Level: Minimal Spender ($189 total)
+• Purchase Style: Omnivore (buys everything)
+• Channel Preference: Store-Leaning
+• Average per Purchase: $11.21
+
+📱 ENGAGEMENT METRICS:
+• Activity Status: Moderately Active
+• Purchase Frequency: 16.9 total purchases
+• Monthly Website Visits: 6.4
+• Campaign Response: Neutral
+        
+🔍 DISTINCTIVE CHARACTERISTICS:
+  • This segment represents average customers across most metrics
+--------------------------------------------------------------------------------
+
+╔════════════════════════════════════════════════════════════╗
+║  SEGMENT 1: Mid-Life · Premium · Couples
+║  888 customers (39.6% of total)
+╚════════════════════════════════════════════════════════════╝
+
+📊 DEMOGRAPHIC PROFILE:
+• Income: Luxury/Ultra-High Income ($72,010)
+• Life Stage: Mid-Life
+• Family: Empty Nesters / Couples
+• Household Size: ~2 people
+
+💰 SPENDING BEHAVIOR:
+• Spending Level: Heavy Spender ($1,240 total)
+• Purchase Style: Omnivore (buys everything)
+• Channel Preference: Store-Forward
+• Average per Purchase: $49.22
+
+📱 ENGAGEMENT METRICS:
+• Activity Status: Moderately Active
+• Purchase Frequency: 25.2 total purchases
+• Monthly Website Visits: 3.7
+• Campaign Response: Neutral
+        
+🔍 DISTINCTIVE CHARACTERISTICS:
+  • This segment represents average customers across most metrics
+--------------------------------------------------------------------------------

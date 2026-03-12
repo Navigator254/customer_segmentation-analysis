@@ -1,0 +1,147 @@
+====================================================================================================
+CUSTOMER SEGMENTATION ANALYSIS - COMPLETE REPORT
+====================================================================================================
+
+Report Generated: 2026-03-12 02:23:42
+Analysis Version: 2.0
+Model Used: K-Means
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Total Customers Analyzed: 2,240
+Number of Segments Identified: 2
+Features Used in Clustering: 14
+Best Silhouette Score: 0.3864
+
+SEGMENT OVERVIEW
+--------------------------------------------------------------------------------
+Segment    Name                                     Size       Percentage  
+--------------------------------------------------------------------------------
+0          Early Career · Budget-Conscious · Young  1352       60.4%
+1          Mid-Life · Premium · Couples             888        39.6%
+
+
+DETAILED SEGMENT PROFILES
+================================================================================
+
+
+╔════════════════════════════════════════════════════════════╗
+║  SEGMENT 0: Early Career · Budget-Conscious · Young Families
+║  1352 customers (60.4% of total)
+╚════════════════════════════════════════════════════════════╝
+
+📊 DEMOGRAPHIC PROFILE:
+• Income: Low Income ($38,882)
+• Life Stage: Early Career
+• Family: One Child
+• Household Size: ~3 people
+
+💰 SPENDING BEHAVIOR:
+• Spending Level: Minimal Spender ($189 total)
+• Purchase Style: Omnivore (buys everything)
+• Channel Preference: Store-Leaning
+• Average per Purchase: $11.21
+
+📱 ENGAGEMENT METRICS:
+• Activity Status: Moderately Active
+• Purchase Frequency: 16.9 total purchases
+• Monthly Website Visits: 6.4
+• Campaign Response: Neutral
+        
+🔍 DISTINCTIVE CHARACTERISTICS:
+  • This segment represents average customers across most metrics
+--------------------------------------------------------------------------------
+
+
+╔════════════════════════════════════════════════════════════╗
+║  SEGMENT 1: Mid-Life · Premium · Couples
+║  888 customers (39.6% of total)
+╚════════════════════════════════════════════════════════════╝
+
+📊 DEMOGRAPHIC PROFILE:
+• Income: Luxury/Ultra-High Income ($72,010)
+• Life Stage: Mid-Life
+• Family: Empty Nesters / Couples
+• Household Size: ~2 people
+
+💰 SPENDING BEHAVIOR:
+• Spending Level: Heavy Spender ($1,240 total)
+• Purchase Style: Omnivore (buys everything)
+• Channel Preference: Store-Forward
+• Average per Purchase: $49.22
+
+📱 ENGAGEMENT METRICS:
+• Activity Status: Moderately Active
+• Purchase Frequency: 25.2 total purchases
+• Monthly Website Visits: 3.7
+• Campaign Response: Neutral
+        
+🔍 DISTINCTIVE CHARACTERISTICS:
+  • This segment represents average customers across most metrics
+--------------------------------------------------------------------------------
+
+================================================================================
+TARGETED MARKETING STRATEGIES
+================================================================================
+
+SEGMENT 0: Early Career · Budget-Conscious · Young Families
+Size: 1352 customers (60.4%)
+------------------------------------------------------------
+Marketing Channels:
+  • 📱🏬 Balanced Omnichannel Approach
+
+Product Focus:
+  • 📦 Best-Selling Products
+  • 📊 New Arrivals
+
+Promotion Strategy: 🏷️ Price Promotions, BOGO Offers, Clearance Events
+Messaging Theme: Savings, Value, Affordability
+Budget Allocation: 40% Digital / 40% In-Store / 20% Direct
+Retention Strategy: Re-activate with compelling offers
+Engagement Tactics:
+  • 🎯 Targeted Re-engagement Campaigns
+  • 💰 Special Discount Codes
+  • 📊 Preference Center Updates
+
+
+SEGMENT 1: Mid-Life · Premium · Couples
+Size: 888 customers (39.6%)
+------------------------------------------------------------
+Marketing Channels:
+  • 📱🏬 Balanced Omnichannel Approach
+
+Product Focus:
+  • 📦 Best-Selling Products
+  • 📊 New Arrivals
+
+Promotion Strategy: 👑 Exclusive VIP Access, Early Releases, Private Shopping Events
+Messaging Theme: Premium, Exclusivity, Status
+Budget Allocation: 40% Digital / 40% In-Store / 20% Direct
+Retention Strategy: Re-activate with compelling offers
+Engagement Tactics:
+  • 🎯 Targeted Re-engagement Campaigns
+  • 💰 Special Discount Codes
+  • 📊 Preference Center Updates
+
+
+================================================================================
+MODEL PERFORMANCE SUMMARY
+================================================================================
+                          Silhouette Score  Calinski-Harabasz  Davies-Bouldin  Clusters Found  Noise Points  Composite Score  Davies-Bouldin_Inverted
+K-Means                           0.301563        1115.258237        1.351155             2.0           0.0         0.628950                 0.740107
+K-Means++                         0.301563        1115.258237        1.351155             2.0           0.0         0.628950                 0.740107
+Gaussian Mixture (Tied)           0.282102         945.923702        1.394110             2.0           0.0         0.552081                 0.717303
+Birch                             0.262724         952.517491        1.472673             2.0           0.0         0.520014                 0.679037
+Agglomerative (Ward)              0.265305         947.664827        1.481234             2.0           0.0         0.518903                 0.675112
+Gaussian Mixture (Full)           0.244043         874.975957        1.511986             2.0           0.0         0.472054                 0.661381
+Agglomerative (Complete)          0.386381          26.128356        1.190203             2.0           0.0         0.412083                 0.840192
+DBSCAN                                 NaN                NaN             NaN             1.0        2240.0         0.333333                      NaN
+
+================================================================================
+KEY RECOMMENDATIONS
+================================================================================
+1. Prioritize high-value segments for immediate marketing campaigns
+2. Develop personalized communication strategies for each segment
+3. Implement segment-specific product recommendations
+4. Monitor segment migration over time
+5. Regularly update segmentation based on new data

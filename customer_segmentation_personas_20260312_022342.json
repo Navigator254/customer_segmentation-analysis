@@ -1,0 +1,62 @@
+{
+  "0": {
+    "name": "Early Career \u00b7 Budget-Conscious \u00b7 Young Families",
+    "size": 1352,
+    "percentage": 60.357142857142854,
+    "characteristics": {
+      "income_level": "Low Income",
+      "spending_level": "Minimal Spender",
+      "family_type": "Small Family",
+      "engagement": "Moderately Active",
+      "life_stage": "Early Career",
+      "channel_pref": "Store-Leaning",
+      "campaign_response": "Neutral"
+    },
+    "profile": {
+      "Income": 38881.85,
+      "TotalChildren": 1.27,
+      "TotalSpending": 189.37,
+      "TotalPurchases": 16.89,
+      "Recency": 48.58,
+      "NumWebVisitsMonth": 6.39,
+      "SpendingDiversity": 5.23,
+      "IncomePerPerson": 12163.74,
+      "SpendingToIncome": 0.0,
+      "AgeAtEnrollment": 43.08,
+      "CustomerTenure": 337.58,
+      "WebVsStore": -0.91,
+      "FamilySize": 3.27,
+      "AvgSpending": 31.56
+    }
+  },
+  "1": {
+    "name": "Mid-Life \u00b7 Premium \u00b7 Couples",
+    "size": 888,
+    "percentage": 39.64285714285714,
+    "characteristics": {
+      "income_level": "Luxury/Ultra-High Income",
+      "spending_level": "Heavy Spender",
+      "family_type": "No Children",
+      "engagement": "Moderately Active",
+      "life_stage": "Mid-Life",
+      "channel_pref": "Store-Forward",
+      "campaign_response": "Neutral"
+    },
+    "profile": {
+      "Income": 72009.78,
+      "TotalChildren": 0.47,
+      "TotalSpending": 1239.82,
+      "TotalPurchases": 25.19,
+      "Recency": 49.92,
+      "NumWebVisitsMonth": 3.68,
+      "SpendingDiversity": 5.73,
+      "IncomePerPerson": 30876.35,
+      "SpendingToIncome": 0.02,
+      "AgeAtEnrollment": 45.93,
+      "CustomerTenure": 377.94,
+      "WebVsStore": -2.99,
+      "FamilySize": 2.47,
+      "AvgSpending": 206.64
+    }
+  }
+}
